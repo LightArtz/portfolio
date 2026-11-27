@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 
-const words = ["👋 Hello", "👋 Bonjour", "👋 Ciao", "👋 Olà", "👋 やあ", "👋 Guten Tag", "👋 Hallo"];
+const words = ["👋 Hello", "👋 Bonjour", "👋 Ciao", "👋 Olá", "👋 やあ", "👋 Guten Tag", "👋 Hallo"];
 
 const slideUp = {
     initial: {

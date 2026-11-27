@@ -31,8 +31,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <title>Kelson Vincien - Data Engineer Portfolio</title>
-        <meta name="description" content="The portfolio of Kelson Vincien, a Data Engineer specializing in building and maintaining scalable data pipelines and infrastructure. Explore projects featuring Python, SQL, Spark, and cloud technologies." />
+        <title>Kelson Vincien - Data Engineering Portfolio</title>
+        <meta name="description" content="The portfolio of Kelson Vincien, a Computer Science student at Bina Nusantara University and a data engineering intern." />
         <style>{`
           html {
             font-family: ${GeistSans.style.fontFamily};

@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 
 import { useState } from "react"
 
-import { FaAws, FaGitAlt, FaGithub, } from "react-icons/fa";
+import { FaGitAlt, FaGithub, } from "react-icons/fa";
 
 interface Skill {
   name: string
@@ -36,32 +36,29 @@ const skillsData: SkillCard[] = [
   {
     title: "Data Engineering & Databases",
     description:
-      "Proficient in building and managing data systems. I specialize in Python and SQL to design ETL processes, model data warehouses, and ensure data integrity from source to destination.",
+      "I use SQL and Python (pandas, NumPy) to build ETL and ELT pipelines on PostgreSQL, SQL Server and Snowflake, with change detection, reconciliation and validation checks.",
     skills: [
       { name: "Python", icon: "/icon/language/python.svg", color: "#3776AB" },
       { name: "SQL", icon: "/icon/language/sql.svg", color: "#4479A1" },
       { name: "PostgreSQL", icon: "/icon/language/postgresql.svg", color: "#4169E1" },
       { name: "Pandas", icon: "/icon/language/pandas.svg", color: "#150458" },
       { name: "NumPy", icon: "/icon/language/numpy.svg", color: "#4D77CF" },
-      { name: "Docker", icon: "/icon/language/docker.svg", color: "#2496ED" },
     ],
   },
   {
-    title: "Orchestration & Big Data Technologies",
+    title: "Pipelines & Orchestration",
     description:
-      "Familiar with foundational concepts of modern data stack tools. I have a working knowledge of orchestrating workflows and processing large datasets using industry-standard technologies.",
+      "At work I build pipelines in Apache NiFi. In my own projects I use Airflow and dbt, and run Airflow in Docker.",
     skills: [
       { name: "Apache Airflow", icon: "/icon/de/airflow.svg", color: "#00d1c1" },
-      { name: "Apache Spark", icon: "/icon/de/spark.svg", color: "#E25A1C" },
-      { name: "Databricks", icon: "/icon/de/databricks.svg", color: "#FF3621" },
-      { name: "AWS (S3, EC2)", icon: <FaAws />, color: "#FF9900" },
+      { name: "Docker", icon: "/icon/language/docker.svg", color: "#2496ED" },
       // { name: "Hadoop", icon: "/icon/de/hadoop.svg", color: "#f9e01e" },
     ],
   },
     {
     title: "Data Visualization",
     description:
-      "Passionate about building intuitive dashboards and compelling data narratives. I specialize in transforming raw numbers into clear, actionable stories that drive business decisions.",
+      "I have built dashboards in Tableau, and charts in Python with Matplotlib and Seaborn.",
     skills: [
       { name: "Tableau", icon: "/icon/2-Tableau.svg", color: "#E97627" },
       { name: "Matplotlib", icon: "/icon/2-Matplotlib.svg", color: "#8B008B" },
@@ -71,7 +68,7 @@ const skillsData: SkillCard[] = [
   {
     title: "Development & Project Management",
     description:
-      "Experienced in version control and agile methodologies. I focus on clear communication and efficient workflows to ensure that data projects deliver timely and relevant business value.",
+      "I use Git and GitHub for version control in my own and team projects, and have worked with Agile and Scrum practices and Jira.",
     skills: [
       { name: "Git", icon: <FaGitAlt />, color: "#F05032" },
       { name: "GitHub", icon: <FaGithub />, color: "#FFFFFF" },

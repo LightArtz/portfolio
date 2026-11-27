@@ -13,6 +13,33 @@ import Link from "next/link";
 // Sample project data
 const projects = [
   {
+    id: 12,
+    name: "Seismic Risk Data Pipeline",
+    technologies: ["Python", "Snowflake", "dbt", "Airflow", "Docker"],
+    liveUrl: null,
+    sourceUrl: "https://github.com/LightArtz/seismic-risk-pipeline",
+    type: "Data Pipeline",
+    availability: ["Open Source"],
+  },
+  {
+    id: 13,
+    name: "EV Charging Station Siting in Jakarta (undergraduate thesis)",
+    technologies: ["Python", "OpenStreetMap", "MCLP"],
+    liveUrl: null,
+    sourceUrl: "https://doi.org/10.17632/sjdtcw5ssp.1",
+    type: "Research",
+    availability: ["Open Source"],
+  },
+  {
+    id: 14,
+    name: "Data Augmentation for Facial Expression Recognition (IEEE ICORIS 2025 paper)",
+    technologies: ["FA-GAN", "CutMix"],
+    liveUrl: "https://doi.org/10.1109/ICORIS67789.2025.11296013",
+    sourceUrl: null,
+    type: "Research",
+    availability: ["Published"],
+  },
+  {
     id: 1,
     name: "End-to-End SQL Data Warehouse",
     technologies: ["SQL", "PostgreSQL", "ETL"],
@@ -27,7 +54,7 @@ const projects = [
     technologies: ["React", "Vite", "Node.js", "Express.js", "PostgreSQL"],
     liveUrl: "https://www.study2challenge.bslc.or.id",
     sourceUrl: "https://github.com/binusstudentlearningcommunity/study2challenge",
-    type: "Visualization",
+    type: "Web App",
     availability: ["Live", "Open Source"],
   },
   {
@@ -63,7 +90,7 @@ const projects = [
     technologies: ["Next.js", "React", "Tailwind CSS", "Supabase"],
     liveUrl: "https://layar-nusantara.vercel.app/",
     sourceUrl: null,
-    type: "Web3",
+    type: "Web App",
     availability: ["Live"],
   },
   {

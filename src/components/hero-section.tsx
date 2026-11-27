@@ -43,24 +43,24 @@ export default function HeroSection() {
           {/* Right Column - Text Content */}
           <div className="text-white space-y-6 order-2 lg:order-2 text-center lg:text-left">
             {/* Small intro line */}
-            <p className="text-gray-300 text-lg md:text-xl font-light font-inter">I am Kelson Vincien, and I specialize in...</p>
+            <p className="text-gray-300 text-lg md:text-xl font-light font-inter">I am Kelson Vincien, and I work on...</p>
 
             {/* Combined large headline */}
             <div className="space-y-2">
               <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-black leading-tight font-inter">
-                Building robust and scalable
+                Data integration and
               </h1>
 
               <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-black leading-tight font-inter">
                 <span className="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
-                  Data Pipelines
+                  data quality
                 </span>
               </h1>
             </div>
 
             {/* Job title */}
             <h2 className="text-xl md:text-2xl lg:text-3xl text-gray-300 font-medium mt-8 font-inter">
-              Data Engineer / Python & SQL Developer
+              Data Engineer Intern / Computer Science Student
             </h2>
 
             {/* Social links */}
