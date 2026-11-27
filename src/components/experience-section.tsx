@@ -23,7 +23,7 @@ const experienceData = [
     period: "Dec 2025 – Present",
     description: [
       "Studied how much demand coverage is lost when public EV charging stations are placed near substations, using open data for mainland Jakarta (OpenStreetMap roads and points of interest, and 58 high-voltage substations).",
-      "With a fellow student, formulated a Maximal Covering Location Problem (MCLP) with a substation-proximity term and compared user-centric, grid-centric and balanced siting. Found the open data, implemented the first version of the model code, and re-ran the main results for the revised manuscript.",
+      "With a fellow student, formulated a Maximal Covering Location Problem (MCLP) with a substation-proximity term and compared user-centric, grid-centric and balanced siting. Found the open data and implemented the first version of the model code.",
       "With 1,848 stations, each covering demand within 250 m in a straight line, grid-centric siting placed stations 1.75 km closer to a substation on average than user-centric siting, but covered 16.6% of demand instead of 85.7%.",
       "First-author journal manuscript, “Balancing demand coverage and substation proximity in siting public electric vehicle charging stations in Jakarta”. The revised manuscript was submitted to Discover Cities on 17 Nov 2026 and is awaiting the editor’s decision. Code and data are public on Mendeley Data (doi: 10.17632/sjdtcw5ssp.1).",
     ],
