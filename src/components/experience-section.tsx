@@ -13,7 +13,7 @@ const experienceData = [
       "Built a nightly production ETL pipeline in Apache NiFi in 7 weeks. It brings 14 regional SQL Server databases into one PostgreSQL customer platform (tens of millions of rows).",
       "Designed change detection for source tables with no update history: each run compares row fingerprints with the last good run, so net inserts, updates and deletes are caught, and it recovers by itself from a missed run.",
       "Migrated 11.2M+ rows from 14 regional databases, which had no entity-relationship diagrams, to a new AI platform. Each business module (for example, products) ran first on one pilot regional database, then passed a human checkpoint and validation checks.",
-      "Designed the LLM-agent workflow for the migration. The agent grades each column mapping by the evidence behind it, and any mapping not graded high goes to a reviewer. Delivery per module fell from an estimated 8 weeks to about 2–7 days.",
+      "Designed the LLM-agent workflow for the migration. The agent grades each column mapping by the evidence behind it, and any mapping not graded high goes to a reviewer. Delivery per module fell from over 8 weeks by hand to about 2–7 days.",
     ],
   },
   {
